@@ -10,6 +10,8 @@ prepare `docker/php.ini` and `docker/supervisor.conf`.
 
 If you need to install custom php extensions, edit in `docker/Dockerfile`.
 
+Laravel installer use Vue starter kit. You may want to change it in `docker/Dockerfile`.
+
 ## Step Three
 
 run `docker compose up -d --build`
