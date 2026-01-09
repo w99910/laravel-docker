@@ -1,0 +1,9 @@
+services:
+  laravel:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - 8000:8000
+    volumes:
+      - ./project:/app
